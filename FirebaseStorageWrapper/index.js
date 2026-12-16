@@ -57,7 +57,7 @@ export default function FirebaseStorageWrapper(
 ) {
   if (config && config.appId) {
     thisLogger("Storage client");
-    FirebaseStorage = services.storage.getStorage();
+    FirebaseStorage = services.storage();
   } else {
     thisLogger("Storage admin");
     FirebaseStorage = FirebaseStorageAdminEmulator(
